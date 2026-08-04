@@ -1,0 +1,10 @@
+# Experimental datasets and generated data
+data/
+
+# MATLAB autosave files
+*.asv
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
